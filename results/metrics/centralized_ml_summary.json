@@ -1,0 +1,38 @@
+{
+  "logistic_regression": {
+    "pr_auc_average_precision": 0.2969885593029422,
+    "roc_auc": 0.6929588142630653,
+    "precision": 0.39473684210526316,
+    "recall": 0.2767527675276753,
+    "f1": 0.32537960954446854,
+    "mcc": 0.2794100905959538,
+    "false_positive_rate": 0.03955968352253182,
+    "threshold": 0.7799999999999999,
+    "confusion_matrix": {
+      "tn": 5584,
+      "fp": 230,
+      "fn": 392,
+      "tp": 150
+    },
+    "training_seconds": 5.46,
+    "model": "logistic_regression"
+  },
+  "random_forest": {
+    "pr_auc_average_precision": 0.3350899342066872,
+    "roc_auc": 0.7924928630091254,
+    "precision": 0.33612040133779264,
+    "recall": 0.37084870848708484,
+    "f1": 0.3526315789473684,
+    "mcc": 0.28944749065227127,
+    "false_positive_rate": 0.06828345373237014,
+    "threshold": 0.25499999999999995,
+    "confusion_matrix": {
+      "tn": 5417,
+      "fp": 397,
+      "fn": 341,
+      "tp": 201
+    },
+    "training_seconds": 10.49,
+    "model": "random_forest"
+  }
+}

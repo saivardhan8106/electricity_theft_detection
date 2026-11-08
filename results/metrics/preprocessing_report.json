@@ -1,0 +1,72 @@
+{
+  "input_file": "data/raw/sgcc.csv",
+  "rows_initial": 42372,
+  "date_columns": 1035,
+  "date_start": "2014-01-01",
+  "date_end": "2016-10-31",
+  "random_state": 42,
+  "inserted_missing_date_columns": [
+    "2016-01-11",
+    "2016-01-12",
+    "2016-02-11",
+    "2016-02-12",
+    "2016-03-11",
+    "2016-03-12",
+    "2016-04-11",
+    "2016-04-12",
+    "2016-05-11",
+    "2016-05-12",
+    "2016-06-11",
+    "2016-06-12",
+    "2016-07-11",
+    "2016-07-12",
+    "2016-08-11",
+    "2016-08-12",
+    "2016-09-11",
+    "2016-09-12",
+    "2016-09-18",
+    "2016-10-11",
+    "2016-10-12"
+  ],
+  "class_counts": {
+    "0": 38757,
+    "1": 3615
+  },
+  "missing_or_non_numeric_cells_initial": 12109740,
+  "negative_cells": 0,
+  "zero_cells": 5643370,
+  "rows_all_missing": 5,
+  "constant_nonmissing_sequences": 2120,
+  "consumers_excluded_all_readings_missing": 5,
+  "excluded_consumer_ids": [
+    "1DA20B5F8ACE6E379E9E1E643DE651A3",
+    "F74C879345037BF76351523FDECC8C75",
+    "A66225A1159051F45EF22E54897C6413",
+    "BE4A628418F6C8E07C549FDF6654F910",
+    "3BA357452769415BE04F5931D15B023B"
+  ],
+  "rows_after_all_missing_exclusion": 42367,
+  "class_counts_after_exclusion": {
+    "0": 38755,
+    "1": 3612
+  },
+  "rows_after_validation": 42367,
+  "train_rows": 29656,
+  "validation_rows": 6355,
+  "test_rows": 6356,
+  "train_shape": [
+    29656,
+    1035
+  ],
+  "validation_shape": [
+    6355,
+    1035
+  ],
+  "test_shape": [
+    6356,
+    1035
+  ],
+  "missing_train_after_imputation": 0,
+  "missing_validation_after_imputation": 0,
+  "missing_test_after_imputation": 0
+}

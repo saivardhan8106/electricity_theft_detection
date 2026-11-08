@@ -1,0 +1,204 @@
+{
+  "mode": "fedavg",
+  "num_clients": 5,
+  "rounds": 10,
+  "local_epochs": 1,
+  "training_seconds": 720.5648784579826,
+  "history": [
+    {
+      "round": 1,
+      "mean_client_loss": 0.06393803042568613,
+      "validation": {
+        "pr_auc": 0.20789806295642066,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    },
+    {
+      "round": 2,
+      "mean_client_loss": 0.06552111987299145,
+      "validation": {
+        "pr_auc": 0.21188162122144544,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    },
+    {
+      "round": 3,
+      "mean_client_loss": 0.06658418259296002,
+      "validation": {
+        "pr_auc": 0.19845927713241146,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    },
+    {
+      "round": 4,
+      "mean_client_loss": 0.06576997119936381,
+      "validation": {
+        "pr_auc": 0.20425614135394632,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    },
+    {
+      "round": 5,
+      "mean_client_loss": 0.06701591521868216,
+      "validation": {
+        "pr_auc": 0.21218271384956366,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    },
+    {
+      "round": 6,
+      "mean_client_loss": 0.06585128643628615,
+      "validation": {
+        "pr_auc": 0.21389283181882346,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    },
+    {
+      "round": 7,
+      "mean_client_loss": 0.06613911673234937,
+      "validation": {
+        "pr_auc": 0.21560568439277952,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    },
+    {
+      "round": 8,
+      "mean_client_loss": 0.06692973159415391,
+      "validation": {
+        "pr_auc": 0.20201341975164291,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    },
+    {
+      "round": 9,
+      "mean_client_loss": 0.06698779766451611,
+      "validation": {
+        "pr_auc": 0.20522513290420402,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    },
+    {
+      "round": 10,
+      "mean_client_loss": 0.0657634162977461,
+      "validation": {
+        "pr_auc": 0.2244088091283171,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      }
+    }
+  ],
+  "loss": "focal",
+  "beta": 0.9999,
+  "gamma": 2.0,
+  "partition": "data/client_partitions/clients_5_alpha_0.5.json",
+  "seed": 42
+}

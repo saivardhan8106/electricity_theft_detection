@@ -1,0 +1,18 @@
+{
+  "pr_auc_average_precision": 0.2969885593029422,
+  "roc_auc": 0.6929588142630653,
+  "precision": 0.39473684210526316,
+  "recall": 0.2767527675276753,
+  "f1": 0.32537960954446854,
+  "mcc": 0.2794100905959538,
+  "false_positive_rate": 0.03955968352253182,
+  "threshold": 0.7799999999999999,
+  "confusion_matrix": {
+    "tn": 5584,
+    "fp": 230,
+    "fn": 392,
+    "tp": 150
+  },
+  "training_seconds": 5.46,
+  "model": "logistic_regression"
+}

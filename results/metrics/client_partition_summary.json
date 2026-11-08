@@ -1,0 +1,1112 @@
+{
+  "project": "APP-FL electricity theft detection",
+  "training_file": "data/processed/train.npz",
+  "partition_method": "dirichlet_by_label",
+  "base_seed": 42,
+  "note": "Client assignments reference row indices in train.npz. Validation and test samples are not partitioned or used.",
+  "configurations": [
+    {
+      "file": "data/client_partitions/clients_5_alpha_0.1.json",
+      "num_clients": 5,
+      "alpha": 0.1,
+      "seed": 50142,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_sizes": [
+        744,
+        17387,
+        10775,
+        178,
+        572
+      ],
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 744,
+          "class_counts": {
+            "0": 4,
+            "1": 740
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 17387,
+          "class_counts": {
+            "0": 17387
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 10775,
+          "class_counts": {
+            "0": 9081,
+            "1": 1694
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 178,
+          "class_counts": {
+            "0": 85,
+            "1": 93
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 572,
+          "class_counts": {
+            "0": 571,
+            "1": 1
+          }
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "class_counts_preserved": true
+      }
+    },
+    {
+      "file": "data/client_partitions/clients_5_alpha_0.5.json",
+      "num_clients": 5,
+      "alpha": 0.5,
+      "seed": 50542,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_sizes": [
+        1348,
+        26926,
+        210,
+        1032,
+        140
+      ],
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 1348,
+          "class_counts": {
+            "0": 514,
+            "1": 834
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 26926,
+          "class_counts": {
+            "0": 25584,
+            "1": 1342
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 210,
+          "class_counts": {
+            "0": 5,
+            "1": 205
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 1032,
+          "class_counts": {
+            "0": 1025,
+            "1": 7
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 140,
+          "class_counts": {
+            "1": 140
+          }
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "class_counts_preserved": true
+      }
+    },
+    {
+      "file": "data/client_partitions/clients_5_alpha_1.0.json",
+      "num_clients": 5,
+      "alpha": 1.0,
+      "seed": 51042,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_sizes": [
+        3235,
+        1564,
+        6688,
+        1506,
+        16663
+      ],
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 3235,
+          "class_counts": {
+            "0": 3196,
+            "1": 39
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 1564,
+          "class_counts": {
+            "0": 1372,
+            "1": 192
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 6688,
+          "class_counts": {
+            "0": 5960,
+            "1": 728
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 1506,
+          "class_counts": {
+            "0": 723,
+            "1": 783
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 16663,
+          "class_counts": {
+            "0": 15877,
+            "1": 786
+          }
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "class_counts_preserved": true
+      }
+    },
+    {
+      "file": "data/client_partitions/clients_10_alpha_0.1.json",
+      "num_clients": 10,
+      "alpha": 0.1,
+      "seed": 100142,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_sizes": [
+        1,
+        308,
+        29,
+        19535,
+        3856,
+        3,
+        589,
+        3085,
+        45,
+        2205
+      ],
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 1,
+          "class_counts": {
+            "1": 1
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 308,
+          "class_counts": {
+            "0": 308
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 29,
+          "class_counts": {
+            "0": 29
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 19535,
+          "class_counts": {
+            "0": 19515,
+            "1": 20
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 3856,
+          "class_counts": {
+            "0": 3855,
+            "1": 1
+          }
+        },
+        {
+          "client_id": "client_005",
+          "num_samples": 3,
+          "class_counts": {
+            "0": 3
+          }
+        },
+        {
+          "client_id": "client_006",
+          "num_samples": 589,
+          "class_counts": {
+            "0": 436,
+            "1": 153
+          }
+        },
+        {
+          "client_id": "client_007",
+          "num_samples": 3085,
+          "class_counts": {
+            "0": 2982,
+            "1": 103
+          }
+        },
+        {
+          "client_id": "client_008",
+          "num_samples": 45,
+          "class_counts": {
+            "1": 45
+          }
+        },
+        {
+          "client_id": "client_009",
+          "num_samples": 2205,
+          "class_counts": {
+            "1": 2205
+          }
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "class_counts_preserved": true
+      }
+    },
+    {
+      "file": "data/client_partitions/clients_10_alpha_0.5.json",
+      "num_clients": 10,
+      "alpha": 0.5,
+      "seed": 100542,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_sizes": [
+        7910,
+        4857,
+        5388,
+        4855,
+        1220,
+        701,
+        647,
+        510,
+        2047,
+        1521
+      ],
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 7910,
+          "class_counts": {
+            "0": 7696,
+            "1": 214
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 4857,
+          "class_counts": {
+            "0": 4817,
+            "1": 40
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 5388,
+          "class_counts": {
+            "0": 5289,
+            "1": 99
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 4855,
+          "class_counts": {
+            "0": 4646,
+            "1": 209
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 1220,
+          "class_counts": {
+            "0": 99,
+            "1": 1121
+          }
+        },
+        {
+          "client_id": "client_005",
+          "num_samples": 701,
+          "class_counts": {
+            "0": 644,
+            "1": 57
+          }
+        },
+        {
+          "client_id": "client_006",
+          "num_samples": 647,
+          "class_counts": {
+            "0": 428,
+            "1": 219
+          }
+        },
+        {
+          "client_id": "client_007",
+          "num_samples": 510,
+          "class_counts": {
+            "0": 153,
+            "1": 357
+          }
+        },
+        {
+          "client_id": "client_008",
+          "num_samples": 2047,
+          "class_counts": {
+            "0": 1837,
+            "1": 210
+          }
+        },
+        {
+          "client_id": "client_009",
+          "num_samples": 1521,
+          "class_counts": {
+            "0": 1519,
+            "1": 2
+          }
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "class_counts_preserved": true
+      }
+    },
+    {
+      "file": "data/client_partitions/clients_10_alpha_1.0.json",
+      "num_clients": 10,
+      "alpha": 1.0,
+      "seed": 101042,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_sizes": [
+        5828,
+        1670,
+        2725,
+        5179,
+        1293,
+        4104,
+        1265,
+        3315,
+        3112,
+        1165
+      ],
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 5828,
+          "class_counts": {
+            "0": 5509,
+            "1": 319
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 1670,
+          "class_counts": {
+            "0": 1592,
+            "1": 78
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 2725,
+          "class_counts": {
+            "0": 2165,
+            "1": 560
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 5179,
+          "class_counts": {
+            "0": 5070,
+            "1": 109
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 1293,
+          "class_counts": {
+            "0": 1183,
+            "1": 110
+          }
+        },
+        {
+          "client_id": "client_005",
+          "num_samples": 4104,
+          "class_counts": {
+            "0": 3604,
+            "1": 500
+          }
+        },
+        {
+          "client_id": "client_006",
+          "num_samples": 1265,
+          "class_counts": {
+            "0": 1067,
+            "1": 198
+          }
+        },
+        {
+          "client_id": "client_007",
+          "num_samples": 3315,
+          "class_counts": {
+            "0": 3162,
+            "1": 153
+          }
+        },
+        {
+          "client_id": "client_008",
+          "num_samples": 3112,
+          "class_counts": {
+            "0": 2779,
+            "1": 333
+          }
+        },
+        {
+          "client_id": "client_009",
+          "num_samples": 1165,
+          "class_counts": {
+            "0": 997,
+            "1": 168
+          }
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "class_counts_preserved": true
+      }
+    },
+    {
+      "file": "data/client_partitions/clients_20_alpha_0.1.json",
+      "num_clients": 20,
+      "alpha": 0.1,
+      "seed": 200142,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_sizes": [
+        1,
+        18094,
+        1,
+        961,
+        33,
+        1247,
+        2564,
+        2435,
+        35,
+        481,
+        1529,
+        164,
+        798,
+        29,
+        651,
+        3,
+        350,
+        49,
+        2,
+        229
+      ],
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 1,
+          "class_counts": {
+            "1": 1
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 18094,
+          "class_counts": {
+            "0": 18019,
+            "1": 75
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 1,
+          "class_counts": {
+            "1": 1
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 961,
+          "class_counts": {
+            "0": 524,
+            "1": 437
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 33,
+          "class_counts": {
+            "1": 33
+          }
+        },
+        {
+          "client_id": "client_005",
+          "num_samples": 1247,
+          "class_counts": {
+            "0": 750,
+            "1": 497
+          }
+        },
+        {
+          "client_id": "client_006",
+          "num_samples": 2564,
+          "class_counts": {
+            "0": 2451,
+            "1": 113
+          }
+        },
+        {
+          "client_id": "client_007",
+          "num_samples": 2435,
+          "class_counts": {
+            "0": 2435
+          }
+        },
+        {
+          "client_id": "client_008",
+          "num_samples": 35,
+          "class_counts": {
+            "0": 35
+          }
+        },
+        {
+          "client_id": "client_009",
+          "num_samples": 481,
+          "class_counts": {
+            "0": 480,
+            "1": 1
+          }
+        },
+        {
+          "client_id": "client_010",
+          "num_samples": 1529,
+          "class_counts": {
+            "0": 1383,
+            "1": 146
+          }
+        },
+        {
+          "client_id": "client_011",
+          "num_samples": 164,
+          "class_counts": {
+            "0": 164
+          }
+        },
+        {
+          "client_id": "client_012",
+          "num_samples": 798,
+          "class_counts": {
+            "1": 798
+          }
+        },
+        {
+          "client_id": "client_013",
+          "num_samples": 29,
+          "class_counts": {
+            "0": 7,
+            "1": 22
+          }
+        },
+        {
+          "client_id": "client_014",
+          "num_samples": 651,
+          "class_counts": {
+            "0": 651
+          }
+        },
+        {
+          "client_id": "client_015",
+          "num_samples": 3,
+          "class_counts": {
+            "1": 3
+          }
+        },
+        {
+          "client_id": "client_016",
+          "num_samples": 350,
+          "class_counts": {
+            "1": 350
+          }
+        },
+        {
+          "client_id": "client_017",
+          "num_samples": 49,
+          "class_counts": {
+            "1": 49
+          }
+        },
+        {
+          "client_id": "client_018",
+          "num_samples": 2,
+          "class_counts": {
+            "1": 2
+          }
+        },
+        {
+          "client_id": "client_019",
+          "num_samples": 229,
+          "class_counts": {
+            "0": 229
+          }
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "class_counts_preserved": true
+      }
+    },
+    {
+      "file": "data/client_partitions/clients_20_alpha_0.5.json",
+      "num_clients": 20,
+      "alpha": 0.5,
+      "seed": 200542,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_sizes": [
+        235,
+        1623,
+        378,
+        1573,
+        1419,
+        482,
+        479,
+        330,
+        1586,
+        911,
+        6015,
+        3126,
+        2440,
+        323,
+        6936,
+        224,
+        211,
+        144,
+        968,
+        253
+      ],
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 235,
+          "class_counts": {
+            "0": 224,
+            "1": 11
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 1623,
+          "class_counts": {
+            "0": 1283,
+            "1": 340
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 378,
+          "class_counts": {
+            "0": 14,
+            "1": 364
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 1573,
+          "class_counts": {
+            "0": 1431,
+            "1": 142
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 1419,
+          "class_counts": {
+            "0": 968,
+            "1": 451
+          }
+        },
+        {
+          "client_id": "client_005",
+          "num_samples": 482,
+          "class_counts": {
+            "0": 274,
+            "1": 208
+          }
+        },
+        {
+          "client_id": "client_006",
+          "num_samples": 479,
+          "class_counts": {
+            "0": 420,
+            "1": 59
+          }
+        },
+        {
+          "client_id": "client_007",
+          "num_samples": 330,
+          "class_counts": {
+            "0": 288,
+            "1": 42
+          }
+        },
+        {
+          "client_id": "client_008",
+          "num_samples": 1586,
+          "class_counts": {
+            "0": 1492,
+            "1": 94
+          }
+        },
+        {
+          "client_id": "client_009",
+          "num_samples": 911,
+          "class_counts": {
+            "0": 905,
+            "1": 6
+          }
+        },
+        {
+          "client_id": "client_010",
+          "num_samples": 6015,
+          "class_counts": {
+            "0": 5961,
+            "1": 54
+          }
+        },
+        {
+          "client_id": "client_011",
+          "num_samples": 3126,
+          "class_counts": {
+            "0": 3004,
+            "1": 122
+          }
+        },
+        {
+          "client_id": "client_012",
+          "num_samples": 2440,
+          "class_counts": {
+            "0": 2432,
+            "1": 8
+          }
+        },
+        {
+          "client_id": "client_013",
+          "num_samples": 323,
+          "class_counts": {
+            "0": 278,
+            "1": 45
+          }
+        },
+        {
+          "client_id": "client_014",
+          "num_samples": 6936,
+          "class_counts": {
+            "0": 6907,
+            "1": 29
+          }
+        },
+        {
+          "client_id": "client_015",
+          "num_samples": 224,
+          "class_counts": {
+            "0": 224
+          }
+        },
+        {
+          "client_id": "client_016",
+          "num_samples": 211,
+          "class_counts": {
+            "0": 2,
+            "1": 209
+          }
+        },
+        {
+          "client_id": "client_017",
+          "num_samples": 144,
+          "class_counts": {
+            "0": 2,
+            "1": 142
+          }
+        },
+        {
+          "client_id": "client_018",
+          "num_samples": 968,
+          "class_counts": {
+            "0": 886,
+            "1": 82
+          }
+        },
+        {
+          "client_id": "client_019",
+          "num_samples": 253,
+          "class_counts": {
+            "0": 133,
+            "1": 120
+          }
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "class_counts_preserved": true
+      }
+    },
+    {
+      "file": "data/client_partitions/clients_20_alpha_1.0.json",
+      "num_clients": 20,
+      "alpha": 1.0,
+      "seed": 201042,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_sizes": [
+        637,
+        487,
+        85,
+        1617,
+        1555,
+        840,
+        2323,
+        1119,
+        580,
+        375,
+        1554,
+        603,
+        506,
+        653,
+        507,
+        75,
+        79,
+        3198,
+        2502,
+        10361
+      ],
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 637,
+          "class_counts": {
+            "0": 627,
+            "1": 10
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 487,
+          "class_counts": {
+            "0": 477,
+            "1": 10
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 85,
+          "class_counts": {
+            "0": 77,
+            "1": 8
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 1617,
+          "class_counts": {
+            "0": 1457,
+            "1": 160
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 1555,
+          "class_counts": {
+            "0": 1483,
+            "1": 72
+          }
+        },
+        {
+          "client_id": "client_005",
+          "num_samples": 840,
+          "class_counts": {
+            "0": 833,
+            "1": 7
+          }
+        },
+        {
+          "client_id": "client_006",
+          "num_samples": 2323,
+          "class_counts": {
+            "0": 2196,
+            "1": 127
+          }
+        },
+        {
+          "client_id": "client_007",
+          "num_samples": 1119,
+          "class_counts": {
+            "0": 903,
+            "1": 216
+          }
+        },
+        {
+          "client_id": "client_008",
+          "num_samples": 580,
+          "class_counts": {
+            "0": 562,
+            "1": 18
+          }
+        },
+        {
+          "client_id": "client_009",
+          "num_samples": 375,
+          "class_counts": {
+            "0": 357,
+            "1": 18
+          }
+        },
+        {
+          "client_id": "client_010",
+          "num_samples": 1554,
+          "class_counts": {
+            "0": 827,
+            "1": 727
+          }
+        },
+        {
+          "client_id": "client_011",
+          "num_samples": 603,
+          "class_counts": {
+            "0": 373,
+            "1": 230
+          }
+        },
+        {
+          "client_id": "client_012",
+          "num_samples": 506,
+          "class_counts": {
+            "0": 465,
+            "1": 41
+          }
+        },
+        {
+          "client_id": "client_013",
+          "num_samples": 653,
+          "class_counts": {
+            "0": 546,
+            "1": 107
+          }
+        },
+        {
+          "client_id": "client_014",
+          "num_samples": 507,
+          "class_counts": {
+            "0": 401,
+            "1": 106
+          }
+        },
+        {
+          "client_id": "client_015",
+          "num_samples": 75,
+          "class_counts": {
+            "0": 40,
+            "1": 35
+          }
+        },
+        {
+          "client_id": "client_016",
+          "num_samples": 79,
+          "class_counts": {
+            "0": 49,
+            "1": 30
+          }
+        },
+        {
+          "client_id": "client_017",
+          "num_samples": 3198,
+          "class_counts": {
+            "0": 3025,
+            "1": 173
+          }
+        },
+        {
+          "client_id": "client_018",
+          "num_samples": 2502,
+          "class_counts": {
+            "0": 2139,
+            "1": 363
+          }
+        },
+        {
+          "client_id": "client_019",
+          "num_samples": 10361,
+          "class_counts": {
+            "0": 10291,
+            "1": 70
+          }
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "class_counts_preserved": true
+      }
+    }
+  ]
+}

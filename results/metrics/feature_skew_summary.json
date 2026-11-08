@@ -1,0 +1,940 @@
+{
+  "partition_method": "kmeans_feature_clustering",
+  "training_file": "data/processed/train.npz",
+  "base_seed": 42,
+  "note": "Only training consumers are partitioned. Validation and test sets remain untouched. Cluster assignment creates feature heterogeneity, but does not guarantee a particular label ratio.",
+  "configurations": [
+    {
+      "file": "data/client_partitions/feature_skew_clients_5.json",
+      "num_clients": 5,
+      "seed": 47,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 29632,
+          "class_counts": {
+            "0": 27118,
+            "1": 2514
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 0.5607591173310048,
+            "mean_of_consumer_stds": 1.5081746992964435
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 0,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 701.7308156866288,
+            "mean_of_consumer_stds": 1385.160368063447
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 3,
+          "class_counts": {
+            "0": 3,
+            "1": 0
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 113.53146998808167,
+            "mean_of_consumer_stds": 3666.382923604613
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 2,
+          "class_counts": {
+            "0": 0,
+            "1": 2
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 382.47578814298106,
+            "mean_of_consumer_stds": 1584.6623319898067
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 18,
+          "class_counts": {
+            "0": 7,
+            "1": 11
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 113.35268617355854,
+            "mean_of_consumer_stds": 95.93885643997532
+          }
+        }
+      ],
+      "cluster_feature_summaries": [
+        {
+          "client_id": "client_000",
+          "cluster_size": 29632,
+          "cluster_label": 0,
+          "summary_feature_means": [
+            0.5607591173310034,
+            1.5081746992964433,
+            0.27173613614819814,
+            -0.3420033393100399,
+            1.8153077944427034,
+            0.4575196160990107
+          ]
+        },
+        {
+          "client_id": "client_001",
+          "cluster_size": 1,
+          "cluster_label": 1,
+          "summary_feature_means": [
+            701.7308156866288,
+            1385.160368063447,
+            0.028735632076859474,
+            -0.10632184147834778,
+            3217.5479003906257,
+            316.2313580676919
+          ]
+        },
+        {
+          "client_id": "client_002",
+          "cluster_size": 3,
+          "cluster_label": 2,
+          "summary_feature_means": [
+            113.53146998808167,
+            3666.382923604613,
+            -0.6072797079881033,
+            -0.7349936366081238,
+            0.021392080932855648,
+            228.41836917842116
+          ]
+        },
+        {
+          "client_id": "client_003",
+          "cluster_size": 2,
+          "cluster_label": 3,
+          "summary_feature_means": [
+            382.47578814298106,
+            1584.6623319898067,
+            319.7318115234375,
+            -0.40613027941435575,
+            786.2375366210938,
+            208.55257672457992
+          ]
+        },
+        {
+          "client_id": "client_004",
+          "cluster_size": 18,
+          "cluster_label": 4,
+          "summary_feature_means": [
+            113.35268617355854,
+            95.93885643997532,
+            84.57034884848528,
+            32.25581116769463,
+            264.83903825547964,
+            33.88357290791507
+          ]
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "original_labels_unchanged": true
+      }
+    },
+    {
+      "file": "data/client_partitions/feature_skew_clients_10.json",
+      "num_clients": 10,
+      "seed": 52,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 4384,
+          "class_counts": {
+            "0": 3860,
+            "1": 524
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 2.46122507303895,
+            "mean_of_consumer_stds": 3.1188555102488014
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 0,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 365.55191472707617,
+            "mean_of_consumer_stds": 394.06114259602214
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 3,
+          "class_counts": {
+            "0": 3,
+            "1": 0
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 113.53146998808165,
+            "mean_of_consumer_stds": 3666.3829236046126
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 14,
+          "class_counts": {
+            "0": 8,
+            "1": 6
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 56.61658015495963,
+            "mean_of_consumer_stds": 27.64735158403122
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 2,
+          "class_counts": {
+            "0": 1,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 181.26467697948175,
+            "mean_of_consumer_stds": 65.41568929190294
+          }
+        },
+        {
+          "client_id": "client_005",
+          "num_samples": 8,
+          "class_counts": {
+            "0": 1,
+            "1": 7
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 145.66824688453113,
+            "mean_of_consumer_stds": 178.13017999428962
+          }
+        },
+        {
+          "client_id": "client_006",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 0,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 701.7308156866288,
+            "mean_of_consumer_stds": 1385.160368063447
+          }
+        },
+        {
+          "client_id": "client_007",
+          "num_samples": 160,
+          "class_counts": {
+            "0": 102,
+            "1": 58
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 21.517623965138334,
+            "mean_of_consumer_stds": 16.442680572022265
+          }
+        },
+        {
+          "client_id": "client_008",
+          "num_samples": 25082,
+          "class_counts": {
+            "0": 23153,
+            "1": 1929
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 0.08386191332616419,
+            "mean_of_consumer_stds": 1.123128335710984
+          }
+        },
+        {
+          "client_id": "client_009",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 0,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 399.39966155888595,
+            "mean_of_consumer_stds": 2775.263521383591
+          }
+        }
+      ],
+      "cluster_feature_summaries": [
+        {
+          "client_id": "client_000",
+          "cluster_size": 4384,
+          "cluster_label": 0,
+          "summary_feature_means": [
+            2.461225073038954,
+            3.1188555102487996,
+            1.8123953438774079,
+            0.3775138434010509,
+            5.52494581389174,
+            1.0397452199821549
+          ]
+        },
+        {
+          "client_id": "client_001",
+          "cluster_size": 1,
+          "cluster_label": 1,
+          "summary_feature_means": [
+            365.55191472707617,
+            394.06114259602214,
+            253.18008422851562,
+            -0.8429118990898132,
+            1022.1455688476562,
+            195.14512909230947
+          ]
+        },
+        {
+          "client_id": "client_002",
+          "cluster_size": 3,
+          "cluster_label": 2,
+          "summary_feature_means": [
+            113.53146998808165,
+            3666.3829236046126,
+            -0.6072797079881033,
+            -0.7349936366081238,
+            0.021392080932855648,
+            228.41836917842116
+          ]
+        },
+        {
+          "client_id": "client_003",
+          "cluster_size": 14,
+          "cluster_label": 3,
+          "summary_feature_means": [
+            56.61658015495963,
+            27.647351584031217,
+            51.57183878762381,
+            29.718609782627652,
+            96.29400694710868,
+            12.550343464967018
+          ]
+        },
+        {
+          "client_id": "client_004",
+          "cluster_size": 2,
+          "cluster_label": 4,
+          "summary_feature_means": [
+            181.26467697948175,
+            65.41568929190294,
+            175.0191535949707,
+            133.45593948364257,
+            268.5363967895508,
+            28.462736335708563
+          ]
+        },
+        {
+          "client_id": "client_005",
+          "cluster_size": 8,
+          "cluster_label": 5,
+          "summary_feature_means": [
+            145.66824688453116,
+            178.13017999428962,
+            76.25862140208483,
+            0.39386972230859113,
+            440.5079044342041,
+            54.047882717264415
+          ]
+        },
+        {
+          "client_id": "client_006",
+          "cluster_size": 1,
+          "cluster_label": 6,
+          "summary_feature_means": [
+            701.7308156866288,
+            1385.160368063447,
+            0.028735632076859474,
+            -0.10632184147834778,
+            3217.5479003906257,
+            316.2313580676919
+          ]
+        },
+        {
+          "client_id": "client_007",
+          "cluster_size": 160,
+          "cluster_label": 7,
+          "summary_feature_means": [
+            21.517623965138334,
+            16.44268057202226,
+            18.292810111981815,
+            4.249401333429999,
+            43.95431278944015,
+            6.006616314976599
+          ]
+        },
+        {
+          "client_id": "client_008",
+          "cluster_size": 25082,
+          "cluster_label": 8,
+          "summary_feature_means": [
+            0.08386191332616454,
+            1.123128335710985,
+            -0.11881637673602016,
+            -0.5013430598013698,
+            0.8729367128936679,
+            0.318268502466764
+          ]
+        },
+        {
+          "client_id": "client_009",
+          "cluster_size": 1,
+          "cluster_label": 9,
+          "summary_feature_means": [
+            399.39966155888595,
+            2775.263521383591,
+            386.2835388183594,
+            0.030651340261101723,
+            550.3295043945312,
+            221.96002435685037
+          ]
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "original_labels_unchanged": true
+      }
+    },
+    {
+      "file": "data/client_partitions/feature_skew_clients_20.json",
+      "num_clients": 20,
+      "seed": 62,
+      "num_training_samples": 29656,
+      "overall_class_counts": {
+        "0": 27128,
+        "1": 2528
+      },
+      "client_summaries": [
+        {
+          "client_id": "client_000",
+          "num_samples": 2519,
+          "class_counts": {
+            "0": 2207,
+            "1": 312
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 2.562249774431991,
+            "mean_of_consumer_stds": 3.143396953464307
+          }
+        },
+        {
+          "client_id": "client_001",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 0,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 365.55191472707617,
+            "mean_of_consumer_stds": 394.06114259602214
+          }
+        },
+        {
+          "client_id": "client_002",
+          "num_samples": 3,
+          "class_counts": {
+            "0": 3,
+            "1": 0
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 113.53146998808167,
+            "mean_of_consumer_stds": 3666.382923604613
+          }
+        },
+        {
+          "client_id": "client_003",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 1,
+            "1": 0
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 130.8319211731351,
+            "mean_of_consumer_stds": 59.534569831876475
+          }
+        },
+        {
+          "client_id": "client_004",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 0,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 701.7308156866288,
+            "mean_of_consumer_stds": 1385.160368063447
+          }
+        },
+        {
+          "client_id": "client_005",
+          "num_samples": 3,
+          "class_counts": {
+            "0": 0,
+            "1": 3
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 107.07533891883618,
+            "mean_of_consumer_stds": 83.25902342385903
+          }
+        },
+        {
+          "client_id": "client_006",
+          "num_samples": 12607,
+          "class_counts": {
+            "0": 11477,
+            "1": 1130
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 0.5859329766877959,
+            "mean_of_consumer_stds": 1.252925519207616
+          }
+        },
+        {
+          "client_id": "client_007",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 0,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 399.39966155888595,
+            "mean_of_consumer_stds": 2775.263521383591
+          }
+        },
+        {
+          "client_id": "client_008",
+          "num_samples": 113,
+          "class_counts": {
+            "0": 62,
+            "1": 51
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 14.19689391681819,
+            "mean_of_consumer_stds": 11.363630300545163
+          }
+        },
+        {
+          "client_id": "client_009",
+          "num_samples": 44,
+          "class_counts": {
+            "0": 31,
+            "1": 13
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 22.7887400166388,
+            "mean_of_consumer_stds": 11.620695351479004
+          }
+        },
+        {
+          "client_id": "client_010",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 0,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 310.4567621996118,
+            "mean_of_consumer_stds": 512.9991138125068
+          }
+        },
+        {
+          "client_id": "client_011",
+          "num_samples": 1,
+          "class_counts": {
+            "0": 0,
+            "1": 1
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 231.69743278582843,
+            "mean_of_consumer_stds": 71.2968087519294
+          }
+        },
+        {
+          "client_id": "client_012",
+          "num_samples": 14076,
+          "class_counts": {
+            "0": 13130,
+            "1": 946
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": -0.22527024704315016,
+            "mean_of_consumer_stds": 1.0775640269425129
+          }
+        },
+        {
+          "client_id": "client_013",
+          "num_samples": 3,
+          "class_counts": {
+            "0": 1,
+            "1": 2
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 123.39427841566398,
+            "mean_of_consumer_stds": 187.0787804566393
+          }
+        },
+        {
+          "client_id": "client_014",
+          "num_samples": 186,
+          "class_counts": {
+            "0": 168,
+            "1": 18
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 6.560094958438537,
+            "mean_of_consumer_stds": 4.801917873144851
+          }
+        },
+        {
+          "client_id": "client_015",
+          "num_samples": 3,
+          "class_counts": {
+            "0": 3,
+            "1": 0
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 91.34533844653379,
+            "mean_of_consumer_stds": 39.38049780314035
+          }
+        },
+        {
+          "client_id": "client_016",
+          "num_samples": 17,
+          "class_counts": {
+            "0": 9,
+            "1": 8
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 41.97725152064003,
+            "mean_of_consumer_stds": 30.358088888351215
+          }
+        },
+        {
+          "client_id": "client_017",
+          "num_samples": 10,
+          "class_counts": {
+            "0": 5,
+            "1": 5
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 41.04414396351032,
+            "mean_of_consumer_stds": 17.363603767909684
+          }
+        },
+        {
+          "client_id": "client_018",
+          "num_samples": 2,
+          "class_counts": {
+            "0": 0,
+            "1": 2
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 135.81751403393346,
+            "mean_of_consumer_stds": 98.15715279411715
+          }
+        },
+        {
+          "client_id": "client_019",
+          "num_samples": 64,
+          "class_counts": {
+            "0": 31,
+            "1": 33
+          },
+          "feature_summary": {
+            "mean_of_consumer_means": 17.582036432826314,
+            "mean_of_consumer_stds": 37.31111125240314
+          }
+        }
+      ],
+      "cluster_feature_summaries": [
+        {
+          "client_id": "client_000",
+          "cluster_size": 2519,
+          "cluster_label": 0,
+          "summary_feature_means": [
+            2.56224977443199,
+            3.1433969534643103,
+            1.99879840349824,
+            0.45335336469161736,
+            5.469152146490384,
+            1.0635079796769438
+          ]
+        },
+        {
+          "client_id": "client_001",
+          "cluster_size": 1,
+          "cluster_label": 1,
+          "summary_feature_means": [
+            365.55191472707617,
+            394.06114259602214,
+            253.18008422851562,
+            -0.8429118990898132,
+            1022.1455688476562,
+            195.14512909230947
+          ]
+        },
+        {
+          "client_id": "client_002",
+          "cluster_size": 3,
+          "cluster_label": 2,
+          "summary_feature_means": [
+            113.53146998808167,
+            3666.382923604613,
+            -0.6072797079881033,
+            -0.7349936366081238,
+            0.021392080932855648,
+            228.41836917842116
+          ]
+        },
+        {
+          "client_id": "client_003",
+          "cluster_size": 1,
+          "cluster_label": 3,
+          "summary_feature_means": [
+            130.8319211731351,
+            59.534569831876475,
+            123.98467254638672,
+            102.03065338134766,
+            208.53640441894532,
+            21.004928476560853
+          ]
+        },
+        {
+          "client_id": "client_004",
+          "cluster_size": 1,
+          "cluster_label": 4,
+          "summary_feature_means": [
+            701.7308156866288,
+            1385.160368063447,
+            0.028735632076859474,
+            -0.10632184147834778,
+            3217.5479003906257,
+            316.2313580676919
+          ]
+        },
+        {
+          "client_id": "client_005",
+          "cluster_size": 3,
+          "cluster_label": 5,
+          "summary_feature_means": [
+            107.07533891883618,
+            83.25902342385903,
+            98.53129069010417,
+            9.026181508228184,
+            227.51979980468752,
+            35.736323192936915
+          ]
+        },
+        {
+          "client_id": "client_006",
+          "cluster_size": 12607,
+          "cluster_label": 6,
+          "summary_feature_means": [
+            0.5859329766877956,
+            1.2529255192076239,
+            0.29118371261385145,
+            -0.13843143087426357,
+            1.7032015601456671,
+            0.4248059324979907
+          ]
+        },
+        {
+          "client_id": "client_007",
+          "cluster_size": 1,
+          "cluster_label": 7,
+          "summary_feature_means": [
+            399.39966155888595,
+            2775.263521383591,
+            386.2835388183594,
+            0.030651340261101723,
+            550.3295043945312,
+            221.96002435685037
+          ]
+        },
+        {
+          "client_id": "client_008",
+          "cluster_size": 113,
+          "cluster_label": 8,
+          "summary_feature_means": [
+            14.196893916818187,
+            11.363630300545164,
+            13.706811744554908,
+            0.2704370525146349,
+            28.894534311885334,
+            4.367927107531073
+          ]
+        },
+        {
+          "client_id": "client_009",
+          "cluster_size": 44,
+          "cluster_label": 9,
+          "summary_feature_means": [
+            22.7887400166388,
+            11.620695351479002,
+            20.90552085096186,
+            10.797805627909575,
+            38.37526122006504,
+            5.636449778620311
+          ]
+        },
+        {
+          "client_id": "client_010",
+          "cluster_size": 1,
+          "cluster_label": 10,
+          "summary_feature_means": [
+            310.4567621996118,
+            512.9991138125068,
+            0.03256705030798912,
+            -0.09195402264595032,
+            1201.4559326171875,
+            46.947493064353274
+          ]
+        },
+        {
+          "client_id": "client_011",
+          "cluster_size": 1,
+          "cluster_label": 11,
+          "summary_feature_means": [
+            231.69743278582843,
+            71.2968087519294,
+            226.0536346435547,
+            164.8812255859375,
+            328.53638916015626,
+            35.92054419485628
+          ]
+        },
+        {
+          "client_id": "client_012",
+          "cluster_size": 14076,
+          "cluster_label": 12,
+          "summary_feature_means": [
+            -0.2252702470431493,
+            1.0775640269425126,
+            -0.36444489248047485,
+            -0.7621704511897118,
+            0.38018892070048593,
+            0.26417880209863565
+          ]
+        },
+        {
+          "client_id": "client_013",
+          "cluster_size": 3,
+          "cluster_label": 13,
+          "summary_feature_means": [
+            123.39427841566398,
+            187.0787804566393,
+            20.20370373254021,
+            -0.08275861839453379,
+            463.8569641113281,
+            51.046591698456865
+          ]
+        },
+        {
+          "client_id": "client_014",
+          "cluster_size": 186,
+          "cluster_label": 14,
+          "summary_feature_means": [
+            6.560094958438537,
+            4.80191787314485,
+            5.929695554958877,
+            3.232515557286562,
+            10.889661353634251,
+            1.7885290446768205
+          ]
+        },
+        {
+          "client_id": "client_015",
+          "cluster_size": 3,
+          "cluster_label": 15,
+          "summary_feature_means": [
+            91.34533844653379,
+            39.38049780314035,
+            86.01532491048177,
+            51.53001251220703,
+            147.76245117187503,
+            18.563681548894404
+          ]
+        },
+        {
+          "client_id": "client_016",
+          "cluster_size": 17,
+          "cluster_label": 16,
+          "summary_feature_means": [
+            41.97725152064003,
+            30.358088888351222,
+            40.32488160974839,
+            -0.05925174820894264,
+            82.5757049111759,
+            12.345836240939937
+          ]
+        },
+        {
+          "client_id": "client_017",
+          "cluster_size": 10,
+          "cluster_label": 17,
+          "summary_feature_means": [
+            41.04414396351032,
+            17.363603767909684,
+            38.127777671813966,
+            23.71409969329834,
+            65.01927299499513,
+            8.291650732141347
+          ]
+        },
+        {
+          "client_id": "client_018",
+          "cluster_size": 2,
+          "cluster_label": 18,
+          "summary_feature_means": [
+            135.81751403393346,
+            98.15715279411715,
+            168.25670623779297,
+            0.3710728093981743,
+            251.55651245117187,
+            81.09204027051109
+          ]
+        },
+        {
+          "client_id": "client_019",
+          "cluster_size": 64,
+          "cluster_label": 19,
+          "summary_feature_means": [
+            17.58203643282632,
+            37.31111125240314,
+            0.9231172224681359,
+            -0.22103089527226985,
+            65.08746386675631,
+            7.264082057881364
+          ]
+        }
+      ],
+      "validation": {
+        "all_samples_assigned_once": true,
+        "no_empty_clients": true,
+        "original_labels_unchanged": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "pr_auc_average_precision": 0.29750560506847895,
+  "roc_auc": 0.7659922226157245,
+  "precision": 0.3042291950886767,
+  "recall": 0.4114391143911439,
+  "f1": 0.34980392156862744,
+  "mcc": 0.28305472765142237,
+  "false_positive_rate": 0.08771929824561403,
+  "threshold": 0.19,
+  "confusion_matrix": {
+    "tn": 5304,
+    "fp": 510,
+    "fn": 319,
+    "tp": 223
+  },
+  "model": "centralized_cnn_lstm",
+  "best_epoch": 15,
+  "best_validation_pr_auc": 0.2819289517625109,
+  "training_seconds": 1420.91,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "loss": "BCEWithLogitsLoss"
+}

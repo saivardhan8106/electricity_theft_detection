@@ -1,0 +1,67 @@
+{
+  "algorithm": "DP-FedAvg",
+  "rounds": 5,
+  "local_epochs": 1,
+  "noise_multiplier": 1.2,
+  "max_grad_norm": 1.0,
+  "delta": 0.0043577183846343565,
+  "accountant": "rdp",
+  "privacy_unit": "one consumer",
+  "history": [
+    {
+      "round": 1,
+      "client_epsilons": {
+        "client_000": 0.4237020695551003,
+        "client_001": 0.10085007429789089,
+        "client_002": 1.373531986785906,
+        "client_003": 0.5067817442926837,
+        "client_004": 1.6477939329703593
+      },
+      "maximum_client_epsilon": 1.6477939329703593
+    },
+    {
+      "round": 2,
+      "client_epsilons": {
+        "client_000": 0.5717679502060945,
+        "client_001": 0.11460963254814777,
+        "client_002": 1.8574565188863916,
+        "client_003": 0.6851673544435077,
+        "client_004": 2.2426086513843484
+      },
+      "maximum_client_epsilon": 2.2426086513843484
+    },
+    {
+      "round": 3,
+      "client_epsilons": {
+        "client_000": 0.6992776912394256,
+        "client_001": 0.12562792318413504,
+        "client_002": 2.25011781208137,
+        "client_003": 0.8358142897427409,
+        "client_004": 2.7247755043533486
+      },
+      "maximum_client_epsilon": 2.7247755043533486
+    },
+    {
+      "round": 4,
+      "client_epsilons": {
+        "client_000": 0.8127208911355209,
+        "client_001": 0.13664621382012235,
+        "client_002": 2.595305102337112,
+        "client_003": 0.9690956039124217,
+        "client_004": 3.1479273077739514
+      },
+      "maximum_client_epsilon": 3.1479273077739514
+    },
+    {
+      "round": 5,
+      "client_epsilons": {
+        "client_000": 0.9160541620853676,
+        "client_001": 0.14766450445610965,
+        "client_002": 2.909133599649156,
+        "client_003": 1.0904011518466323,
+        "client_004": 3.5328614194962595
+      },
+      "maximum_client_epsilon": 3.5328614194962595
+    }
+  ]
+}
