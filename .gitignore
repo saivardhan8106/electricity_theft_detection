@@ -1,0 +1,23 @@
+# Raw datasets
+data/raw/
+
+# Processed datasets
+data/processed/
+
+# Generated NumPy files
+*.npz
+*.npy
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Trained models
+*.h5
+*.keras
+*.pt
+*.pth
