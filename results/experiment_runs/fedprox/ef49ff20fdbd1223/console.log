@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/srimudunuri/Desktop/electricity_theft_detection/scripts/train_federated_baselines.py", line 40, in <module>
+    from federated.fedprox import (
+    ...<3 lines>...
+    )
+ModuleNotFoundError: No module named 'federated'

@@ -1,0 +1,26 @@
+{
+  "run_id": "d6e078d0f37a6791",
+  "phase": "fedprox",
+  "command": [
+    "/Users/srimudunuri/Desktop/electricity_theft_detection/venv/bin/python",
+    "/Users/srimudunuri/Desktop/electricity_theft_detection/scripts/train_federated_baselines.py",
+    "--mode",
+    "fedprox",
+    "--partition",
+    "data/client_partitions/clients_20_alpha_0.1.json",
+    "--loss",
+    "cb_focal",
+    "--mu",
+    "0.001",
+    "--rounds",
+    "10",
+    "--local-epochs",
+    "1",
+    "--seed",
+    "42"
+  ],
+  "status": "failed",
+  "started_at": "2026-11-15T14:02:01.588692+00:00",
+  "return_code": 1,
+  "finished_at": "2026-11-15T14:02:03.080622+00:00"
+}

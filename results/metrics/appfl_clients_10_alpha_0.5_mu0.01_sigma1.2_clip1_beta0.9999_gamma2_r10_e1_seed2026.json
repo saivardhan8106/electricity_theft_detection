@@ -1,0 +1,746 @@
+{
+  "algorithm": "APP-FL",
+  "architecture": "CNN-LSTM",
+  "classification_loss": "CB-Focal",
+  "optimizer": "plain SGD",
+  "aggregation": "sample-count-weighted FedAvg",
+  "privacy_mechanism": "Opacus DP-SGD",
+  "privacy_accountant": "RDP",
+  "privacy_unit": "one consumer",
+  "secure_mode": false,
+  "partition": "data/client_partitions/clients_10_alpha_0.5.json",
+  "partition_alpha": 0.5,
+  "num_clients": 10,
+  "rounds": 10,
+  "local_epochs": 1,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "mu": 0.01,
+  "sigma": 1.2,
+  "max_grad_norm": 1.0,
+  "beta": 0.9999,
+  "gamma": 2.0,
+  "public_class_counts": [
+    950,
+    50
+  ],
+  "delta": 1.2041377439977695e-05,
+  "seed": 2026,
+  "best_round": 10,
+  "best_validation_pr_auc": 0.11116440542542763,
+  "training_seconds": 1720.7519662909908,
+  "best_checkpoint": "results/models/appfl_clients_10_alpha_0.5_mu0.01_sigma1.2_clip1_beta0.9999_gamma2_r10_e1_seed2026_best.pt",
+  "final_checkpoint": "results/models/appfl_clients_10_alpha_0.5_mu0.01_sigma1.2_clip1_beta0.9999_gamma2_r10_e1_seed2026_final.pt",
+  "history": [
+    {
+      "round": 1,
+      "validation": {
+        "pr_auc": 0.08898481073931133,
+        "precision": 1.0,
+        "recall": 0.005535055350553505,
+        "f1": 0.011009174311926606,
+        "mcc": 0.07117146424332556,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 539,
+          "tp": 3
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.025188492914101857,
+          "epsilon": 0.4887840568508915
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.017856026637898988,
+          "epsilon": 0.5408780926239499
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.021636558229182187,
+          "epsilon": 0.532530131257141
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.03211183923491305,
+          "epsilon": 0.5408780926239499
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.3483353086439262,
+          "epsilon": 0.8374444477076003
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.04659453812821927,
+          "epsilon": 1.0709344943991002
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.14457967916328834,
+          "epsilon": 1.1082456842210218
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.2800703464192118,
+          "epsilon": 1.2570827702958762
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.05499857699413315,
+          "epsilon": 0.7108235331887353
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.014953683115391418,
+          "epsilon": 0.79355175748262
+        }
+      },
+      "maximum_client_epsilon": 1.2570827702958762
+    },
+    {
+      "round": 2,
+      "validation": {
+        "pr_auc": 0.09316127922859685,
+        "precision": 1.0,
+        "recall": 0.005535055350553505,
+        "f1": 0.011009174311926606,
+        "mcc": 0.07117146424332556,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 539,
+          "tp": 3
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.024927345694926745,
+          "epsilon": 0.5073209620646297
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.018845167457246088,
+          "epsilon": 0.5759898399138813
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.022362968689378156,
+          "epsilon": 0.5592939171802636
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.03216567422211412,
+          "epsilon": 0.5759898399138813
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.3509189329742877,
+          "epsilon": 0.9580589024479554
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.04703025488362817,
+          "epsilon": 1.2543773540559202
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.1424073497834476,
+          "epsilon": 1.3039008283271154
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.2843889583830054,
+          "epsilon": 1.4988628133520283
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.05310560552668132,
+          "epsilon": 0.7715054105633328
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.015931940372843695,
+          "epsilon": 0.8702735219979947
+        }
+      },
+      "maximum_client_epsilon": 1.4988628133520283
+    },
+    {
+      "round": 3,
+      "validation": {
+        "pr_auc": 0.09687977412998813,
+        "precision": 1.0,
+        "recall": 0.007380073800738007,
+        "f1": 0.014652014652014652,
+        "mcc": 0.08218819780766001,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 538,
+          "tp": 4
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.02560730415686931,
+          "epsilon": 0.5258578672783678
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.01791272871619336,
+          "epsilon": 0.6111015872038128
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.021413480569152786,
+          "epsilon": 0.5860577031033861
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.03331929076837369,
+          "epsilon": 0.6111015872038128
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.3482050525771041,
+          "epsilon": 1.0684183240711587
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.046882395656838174,
+          "epsilon": 1.4184833772672205
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.1444253357788783,
+          "epsilon": 1.4775708939917005
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.2864500109879476,
+          "epsilon": 1.7092265737964933
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.05218417001386404,
+          "epsilon": 0.8321872879379302
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.015132627240336571,
+          "epsilon": 0.9469952865133694
+        }
+      },
+      "maximum_client_epsilon": 1.7092265737964933
+    },
+    {
+      "round": 4,
+      "validation": {
+        "pr_auc": 0.09834941143302238,
+        "precision": 1.0,
+        "recall": 0.007380073800738007,
+        "f1": 0.014652014652014652,
+        "mcc": 0.08218819780766001,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 538,
+          "tp": 4
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.025718529481800544,
+          "epsilon": 0.5443947724921061
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.018813140402823263,
+          "epsilon": 0.6462133344937442
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.021310705672537632,
+          "epsilon": 0.6128214890265087
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.03201562846215442,
+          "epsilon": 0.6462133344937442
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.3437000015279749,
+          "epsilon": 1.1556775831944592
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.046577121613981115,
+          "epsilon": 1.5707060037081528
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.14543141991621428,
+          "epsilon": 1.6379748066355282
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.2729467431568914,
+          "epsilon": 1.8999883092218108
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.05523920436555968,
+          "epsilon": 0.8928691653125277
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.015387029365094472,
+          "epsilon": 1.023717051028744
+        }
+      },
+      "maximum_client_epsilon": 1.8999883092218108
+    },
+    {
+      "round": 5,
+      "validation": {
+        "pr_auc": 0.0985214622662991,
+        "precision": 1.0,
+        "recall": 0.0018450184501845018,
+        "f1": 0.003683241252302026,
+        "mcc": 0.041084396601982154,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 541,
+          "tp": 1
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.026248807289167165,
+          "epsilon": 0.5629316777058442
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.017809934916168817,
+          "epsilon": 0.67857080233777
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.021347311861868386,
+          "epsilon": 0.6395852749496312
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.029445943703821458,
+          "epsilon": 0.67857080233777
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.34711946413303035,
+          "epsilon": 1.2429368423177598
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.04609977206744162,
+          "epsilon": 1.7138030017939683
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.15488797935212414,
+          "epsilon": 1.7881261829232202
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.27353808640265,
+          "epsilon": 2.0764296217694165
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.05544138300638224,
+          "epsilon": 0.9535510426871252
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.015094098123750583,
+          "epsilon": 1.1004388155441187
+        }
+      },
+      "maximum_client_epsilon": 2.0764296217694165
+    },
+    {
+      "round": 6,
+      "validation": {
+        "pr_auc": 0.09874367583049257,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.025254920235559048,
+          "epsilon": 0.5814685829195825
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.01769670914963539,
+          "epsilon": 0.704953372556837
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.021554136434952787,
+          "epsilon": 0.6663490608727538
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.031860863221277645,
+          "epsilon": 0.704953372556837
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.35237944176513464,
+          "epsilon": 1.3301961014410604
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.051400687558237804,
+          "epsilon": 1.8490761934166149
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.12936649445635676,
+          "epsilon": 1.929513087778882
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.28980091612734005,
+          "epsilon": 2.2414744215226343
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.05168084608422045,
+          "epsilon": 1.0142329200617226
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.014808607776058032,
+          "epsilon": 1.1771605800594935
+        }
+      },
+      "maximum_client_epsilon": 2.2414744215226343
+    },
+    {
+      "round": 7,
+      "validation": {
+        "pr_auc": 0.09958625761314034,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "mcc": 0.0,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 542,
+          "tp": 0
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.0260354164912607,
+          "epsilon": 0.6000054881333208
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.018087978404879027,
+          "epsilon": 0.7313359427759039
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.021628420484016947,
+          "epsilon": 0.6931128467958764
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.03080810020712746,
+          "epsilon": 0.7313359427759039
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.34944971348988485,
+          "epsilon": 1.417455360564361
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.052319613479887894,
+          "epsilon": 1.9773967568303288
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.14907192111798379,
+          "epsilon": 2.063531213861456
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.2868195154493855,
+          "epsilon": 2.3968925387909223
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.056135938108023115,
+          "epsilon": 1.0749147974363202
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.01504219760406651,
+          "epsilon": 1.2538823445748684
+        }
+      },
+      "maximum_client_epsilon": 2.3968925387909223
+    },
+    {
+      "round": 8,
+      "validation": {
+        "pr_auc": 0.10067393827911157,
+        "precision": 1.0,
+        "recall": 0.007380073800738007,
+        "f1": 0.014652014652014652,
+        "mcc": 0.08218819780766001,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 538,
+          "tp": 4
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.024536952010340667,
+          "epsilon": 0.6185423933470588
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.016920484740158875,
+          "epsilon": 0.7577185129949708
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.022059003669517588,
+          "epsilon": 0.7198766327189989
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.0312051694807013,
+          "epsilon": 0.7577185129949708
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.3468489810205496,
+          "epsilon": 1.503211084385161
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.043369537408027466,
+          "epsilon": 2.099815614508849
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.15109393108335623,
+          "epsilon": 2.1911466446658903
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.2914370252603187,
+          "epsilon": 2.544514356626067
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.05613676651356151,
+          "epsilon": 1.1355966748109176
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.015019382968352273,
+          "epsilon": 1.330604109090243
+        }
+      },
+      "maximum_client_epsilon": 2.544514356626067
+    },
+    {
+      "round": 9,
+      "validation": {
+        "pr_auc": 0.10532337604078602,
+        "precision": 1.0,
+        "recall": 0.0018450184501845018,
+        "f1": 0.003683241252302026,
+        "mcc": 0.041084396601982154,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 541,
+          "tp": 1
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.02542669212252897,
+          "epsilon": 0.6370792985607971
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.0181079664505056,
+          "epsilon": 0.7841010832140378
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.02207137659974896,
+          "epsilon": 0.7466404186421215
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.030642047945149103,
+          "epsilon": 0.7841010832140378
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.3468700214057949,
+          "epsilon": 1.5865079391420498
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.05239260205105258,
+          "epsilon": 2.216711491204183
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.16259680065682264,
+          "epsilon": 2.313029692152291
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.2782664550005967,
+          "epsilon": 2.6852764783877214
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.050899641751478424,
+          "epsilon": 1.195013743093328
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.01520947606616301,
+          "epsilon": 1.4011664928856105
+        }
+      },
+      "maximum_client_epsilon": 2.6852764783877214
+    },
+    {
+      "round": 10,
+      "validation": {
+        "pr_auc": 0.11116440542542763,
+        "precision": 1.0,
+        "recall": 0.0018450184501845018,
+        "f1": 0.003683241252302026,
+        "mcc": 0.041084396601982154,
+        "fpr": 0.0,
+        "threshold": 0.5,
+        "confusion_matrix": {
+          "tn": 5813,
+          "fp": 0,
+          "fn": 541,
+          "tp": 1
+        }
+      },
+      "clients": {
+        "client_000": {
+          "num_samples": 7910,
+          "classification_loss": 0.025774046025475505,
+          "epsilon": 0.6556162037745352
+        },
+        "client_001": {
+          "num_samples": 4857,
+          "classification_loss": 0.01835413183219611,
+          "epsilon": 0.8104836534331047
+        },
+        "client_002": {
+          "num_samples": 5388,
+          "classification_loss": 0.022875370774644205,
+          "epsilon": 0.7734042045652442
+        },
+        "client_003": {
+          "num_samples": 4855,
+          "classification_loss": 0.030867511807192567,
+          "epsilon": 0.8104836534331047
+        },
+        "client_004": {
+          "num_samples": 1220,
+          "classification_loss": 0.3536645372367846,
+          "epsilon": 1.667215655061617
+        },
+        "client_005": {
+          "num_samples": 701,
+          "classification_loss": 0.04137947288020184,
+          "epsilon": 2.3289412692941336
+        },
+        "client_006": {
+          "num_samples": 647,
+          "classification_loss": 0.13811367282536202,
+          "epsilon": 2.429885948063559
+        },
+        "client_007": {
+          "num_samples": 510,
+          "classification_loss": 0.2603138608946687,
+          "epsilon": 2.820067509311571
+        },
+        "client_008": {
+          "num_samples": 2047,
+          "classification_loss": 0.0578856906216543,
+          "epsilon": 1.248145270885115
+        },
+        "client_009": {
+          "num_samples": 1521,
+          "classification_loss": 0.015174453753143642,
+          "epsilon": 1.4672249313505388
+        }
+      },
+      "maximum_client_epsilon": 2.820067509311571
+    }
+  ]
+}

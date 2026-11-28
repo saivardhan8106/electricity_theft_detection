@@ -1,0 +1,166 @@
+W1116 23:19:19.133000 96156 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+/Users/srimudunuri/Desktop/electricity_theft_detection/venv/lib/python3.13/site-packages/opacus/privacy_engine.py:98: UserWarning: Secure RNG turned off. This is perfectly fine for experimentation as it allows for much faster training performance, but remember to turn it on and retrain one last time before production with ``secure_mode`` turned on.
+  warnings.warn(
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+/Users/srimudunuri/Desktop/electricity_theft_detection/privacy/appfl_client.py:197: UserWarning: Full backward hook is firing when gradients are computed with respect to module outputs since no inputs require gradients. See https://docs.pytorch.org/docs/main/generated/torch.nn.Module.html#torch.nn.Module.register_full_backward_hook for more details.
+  loss.backward()
+Algorithm: APP-FL
+Clients: 10
+Partition: data/client_partitions/clients_10_alpha_0.5.json
+Rounds: 10
+FedProx mu: 0.0
+Noise multiplier: 1.2
+Clipping norm: 1.0
+Delta: 1.2041377439977695e-05
+
+APP-FL round 1/10
+  client_000 | loss=0.027862221855637925 | epsilon=0.4888
+  client_001 | loss=0.02168281463121074 | epsilon=0.5409
+  client_002 | loss=0.024385195501002124 | epsilon=0.5325
+  client_003 | loss=0.0300989234347041 | epsilon=0.5409
+  client_004 | loss=0.2692552584771104 | epsilon=0.8374
+  client_005 | loss=0.04091199139380663 | epsilon=1.0709
+  client_006 | loss=0.11362186347364996 | epsilon=1.1082
+  client_007 | loss=0.21387022329393282 | epsilon=1.2571
+  client_008 | loss=0.049474330525390985 | epsilon=0.7108
+  client_009 | loss=0.019355016284319907 | epsilon=0.7936
+Round 1 | PR-AUC=0.1813476847910686 | F1=0.1566 | max epsilon=1.2571
+
+APP-FL round 2/10
+  client_000 | loss=0.02734361143648146 | epsilon=0.5073
+  client_001 | loss=0.02141161918486626 | epsilon=0.5760
+  client_002 | loss=0.024689496077340226 | epsilon=0.5593
+  client_003 | loss=0.03260406217805663 | epsilon=0.5760
+  client_004 | loss=0.26968035349851527 | epsilon=0.9581
+  client_005 | loss=0.04411714717866928 | epsilon=1.2544
+  client_006 | loss=0.11105227498729445 | epsilon=1.3039
+  client_007 | loss=0.21031300337226302 | epsilon=1.4989
+  client_008 | loss=0.046789937769748956 | epsilon=0.7715
+  client_009 | loss=0.019287834628604693 | epsilon=0.8703
+Round 2 | PR-AUC=0.18075554525936943 | F1=0.1564 | max epsilon=1.4989
+
+APP-FL round 3/10
+  client_000 | loss=0.027089283801139223 | epsilon=0.5259
+  client_001 | loss=0.021063469346884377 | epsilon=0.6111
+  client_002 | loss=0.02429194189955217 | epsilon=0.5861
+  client_003 | loss=0.031146361930066587 | epsilon=0.6111
+  client_004 | loss=0.27160094706672927 | epsilon=1.0684
+  client_005 | loss=0.04568385170354192 | epsilon=1.4185
+  client_006 | loss=0.11276078153703664 | epsilon=1.4776
+  client_007 | loss=0.21670134291207716 | epsilon=1.7092
+  client_008 | loss=0.049093635686306175 | epsilon=0.8322
+  client_009 | loss=0.019164588036806214 | epsilon=0.9470
+Round 3 | PR-AUC=0.18010710429305887 | F1=0.1564 | max epsilon=1.7092
+
+APP-FL round 4/10
+  client_000 | loss=0.02657483021197271 | epsilon=0.5444
+  client_001 | loss=0.020395576962028223 | epsilon=0.6462
+  client_002 | loss=0.023698339137304986 | epsilon=0.6128
+  client_003 | loss=0.02947278992833237 | epsilon=0.6462
+  client_004 | loss=0.27396819680024603 | epsilon=1.1557
+  client_005 | loss=0.04193055683930145 | epsilon=1.5707
+  client_006 | loss=0.11592143356276396 | epsilon=1.6380
+  client_007 | loss=0.22990176433866674 | epsilon=1.9000
+  client_008 | loss=0.04775839817830274 | epsilon=0.8929
+  client_009 | loss=0.01942472499622791 | epsilon=1.0237
+Round 4 | PR-AUC=0.18146574660133058 | F1=0.1706 | max epsilon=1.9000
+
+APP-FL round 5/10
+  client_000 | loss=0.02607129853965368 | epsilon=0.5629
+  client_001 | loss=0.021441601413721277 | epsilon=0.6786
+  client_002 | loss=0.023949296528108066 | epsilon=0.6396
+  client_003 | loss=0.033107178777492884 | epsilon=0.6786
+  client_004 | loss=0.2781519528000137 | epsilon=1.2429
+  client_005 | loss=0.0427612808151158 | epsilon=1.7138
+  client_006 | loss=0.11779268186608827 | epsilon=1.7881
+  client_007 | loss=0.2213115853239905 | epsilon=2.0764
+  client_008 | loss=0.050774489122837156 | epsilon=0.9536
+  client_009 | loss=0.018414820564237048 | epsilon=1.1004
+Round 5 | PR-AUC=0.18073041436815857 | F1=0.1878 | max epsilon=2.0764
+
+APP-FL round 6/10
+  client_000 | loss=0.026107221752812826 | epsilon=0.5815
+  client_001 | loss=0.02062487689064527 | epsilon=0.7050
+  client_002 | loss=0.023654034801921218 | epsilon=0.6663
+  client_003 | loss=0.031765786864687846 | epsilon=0.7050
+  client_004 | loss=0.27994731284154695 | epsilon=1.3302
+  client_005 | loss=0.041565866208210955 | epsilon=1.8491
+  client_006 | loss=0.11834726518344212 | epsilon=1.9295
+  client_007 | loss=0.2227138754917167 | epsilon=2.2415
+  client_008 | loss=0.050390316945258674 | epsilon=1.0142
+  client_009 | loss=0.018663210219028527 | epsilon=1.1772
+Round 6 | PR-AUC=0.18128873458078934 | F1=0.1935 | max epsilon=2.2415
+
+APP-FL round 7/10
+  client_000 | loss=0.026199616852261128 | epsilon=0.6000
+  client_001 | loss=0.0207551648656507 | epsilon=0.7313
+  client_002 | loss=0.022914675683625308 | epsilon=0.6931
+  client_003 | loss=0.03117906184527651 | epsilon=0.7313
+  client_004 | loss=0.2818870624316107 | epsilon=1.4175
+  client_005 | loss=0.03981223734225878 | epsilon=1.9774
+  client_006 | loss=0.1247864792135377 | epsilon=2.0635
+  client_007 | loss=0.2230817098170519 | epsilon=2.3969
+  client_008 | loss=0.04831668983869516 | epsilon=1.0749
+  client_009 | loss=0.018117580515819146 | epsilon=1.2539
+Round 7 | PR-AUC=0.17962050077790775 | F1=0.2441 | max epsilon=2.3969
+
+APP-FL round 8/10
+  client_000 | loss=0.026342027930957856 | epsilon=0.6185
+  client_001 | loss=0.02058488254733187 | epsilon=0.7577
+  client_002 | loss=0.023533318312014752 | epsilon=0.7199
+  client_003 | loss=0.030250223288973147 | epsilon=0.7577
+  client_004 | loss=0.2837046467826909 | epsilon=1.5032
+  client_005 | loss=0.042597694861936125 | epsilon=2.0998
+  client_006 | loss=0.11587101775620665 | epsilon=2.1911
+  client_007 | loss=0.2148814824656037 | epsilon=2.5445
+  client_008 | loss=0.050187942479938775 | epsilon=1.1356
+  client_009 | loss=0.018907443646018145 | epsilon=1.3306
+Round 8 | PR-AUC=0.1787200912755887 | F1=0.2497 | max epsilon=2.5445
+
+APP-FL round 9/10
+  client_000 | loss=0.026725267381918702 | epsilon=0.6371
+  client_001 | loss=0.019474107814540297 | epsilon=0.7841
+  client_002 | loss=0.022889792457112763 | epsilon=0.7466
+  client_003 | loss=0.031770899723639195 | epsilon=0.7841
+  client_004 | loss=0.2822696554820842 | epsilon=1.5865
+  client_005 | loss=0.04419049203910448 | epsilon=2.2167
+  client_006 | loss=0.11661286197728642 | epsilon=2.3130
+  client_007 | loss=0.22678020349621067 | epsilon=2.6853
+  client_008 | loss=0.04665938386466535 | epsilon=1.1950
+  client_009 | loss=0.018221094193578608 | epsilon=1.4012
+Round 9 | PR-AUC=0.1796996313400338 | F1=0.2540 | max epsilon=2.6853
+
+APP-FL round 10/10
+  client_000 | loss=0.026633743996028955 | epsilon=0.6556
+  client_001 | loss=0.020830595168384626 | epsilon=0.8105
+  client_002 | loss=0.023747308545761132 | epsilon=0.7734
+  client_003 | loss=0.029894966605149197 | epsilon=0.8105
+  client_004 | loss=0.2890010044229231 | epsilon=1.6672
+  client_005 | loss=0.03474354924321092 | epsilon=2.3289
+  client_006 | loss=0.11060162753057785 | epsilon=2.4299
+  client_007 | loss=0.22115528926739536 | epsilon=2.8201
+  client_008 | loss=0.05246914683271255 | epsilon=1.2481
+  client_009 | loss=0.017953096145232675 | epsilon=1.4672
+Round 10 | PR-AUC=0.17976250200096203 | F1=0.2525 | max epsilon=2.8201
+
+APP-FL TRAINING COMPLETED
+Best validation round: 4
+Best validation PR-AUC: 0.18146574660133058
+Best checkpoint: results/models/appfl_clients_10_alpha_0.5_mu0_sigma1.2_clip1_beta0.9999_gamma2_r10_e1_seed42_best.pt

@@ -1,0 +1,28 @@
+{
+  "run_id": "a1d269ee7bdb804f",
+  "phase": "final",
+  "command": [
+    "/Users/srimudunuri/Desktop/electricity_theft_detection/venv/bin/python",
+    "/Users/srimudunuri/Desktop/electricity_theft_detection/scripts/train_appfl.py",
+    "--partition",
+    "data/client_partitions/clients_20_alpha_0.1.json",
+    "--rounds",
+    "10",
+    "--local-epochs",
+    "1",
+    "--batch-size",
+    "16",
+    "--mu",
+    "0.0",
+    "--sigma",
+    "1.2",
+    "--clip",
+    "1.0",
+    "--seed",
+    "123"
+  ],
+  "status": "completed",
+  "started_at": "2026-11-17T00:35:28.439221+00:00",
+  "return_code": 0,
+  "finished_at": "2026-11-17T01:03:58.970301+00:00"
+}

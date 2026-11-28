@@ -1,0 +1,52 @@
+{
+  "model": "appfl",
+  "checkpoint": "results/models/appfl_clients_5_alpha_1.0_mu0.01_sigma1.2_clip1_beta0.9999_gamma2_r10_e1_seed2026_best.pt",
+  "threshold_policy": "max_f1",
+  "selected_threshold": 0.48766031861305237,
+  "validation": {
+    "num_samples": 6355,
+    "normal_count": 5813,
+    "theft_count": 542,
+    "theft_prevalence": 0.08528717545239968,
+    "threshold": 0.48766031861305237,
+    "accuracy": 0.8484657749803305,
+    "balanced_accuracy": 0.611847697265894,
+    "precision": 0.22838709677419355,
+    "recall": 0.32656826568265684,
+    "specificity": 0.8971271288491313,
+    "false_positive_rate": 0.10287287115086874,
+    "f1": 0.26879271070615035,
+    "mcc": 0.19093647341309092,
+    "average_precision": 0.2088184847227345,
+    "roc_auc": 0.6321368697086248,
+    "confusion_matrix": {
+      "tn": 5215,
+      "fp": 598,
+      "fn": 365,
+      "tp": 177
+    }
+  },
+  "test": {
+    "num_samples": 6356,
+    "normal_count": 5814,
+    "theft_count": 542,
+    "theft_prevalence": 0.08527375707992448,
+    "threshold": 0.48766031861305237,
+    "accuracy": 0.8497482693517936,
+    "balanced_accuracy": 0.6192366180627751,
+    "precision": 0.23627075351213284,
+    "recall": 0.3413284132841328,
+    "specificity": 0.8971448228414173,
+    "false_positive_rate": 0.10285517715858274,
+    "f1": 0.2792452830188679,
+    "mcc": 0.20265223584033087,
+    "average_precision": 0.21683741316189808,
+    "roc_auc": 0.6675604565643181,
+    "confusion_matrix": {
+      "tn": 5216,
+      "fp": 598,
+      "fn": 357,
+      "tp": 185
+    }
+  }
+}
