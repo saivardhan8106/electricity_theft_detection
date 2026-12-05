@@ -1,0 +1,16 @@
+{
+  "runs": 54,
+  "round_records": 540,
+  "configurations": 18,
+  "matched_fedprox_pairs": 27,
+  "absolute_target": 0.19,
+  "target_hits": 30,
+  "payload_bytes_values": [
+    316932
+  ],
+  "communication_scope": "Estimated full-state tensor unicast, all clients, upload plus download; no protocol overhead or measured network traffic.",
+  "timing_scope": "Recorded total training wall time; average per round only.",
+  "relative_target_scope": "Retrospective first hit of 95% of own observed peak; not a prospective stopping rule.",
+  "privacy_scope": "Conditional training-update accounting.",
+  "seed_scope": "Three training seeds on fixed partitions."
+}

@@ -1,0 +1,6 @@
+{
+  "common_delta": 1.2041377439977695e-05,
+  "verified_runs": 57,
+  "failed_runs": 0,
+  "scope": "conditional training-update accounting; not full pipeline DP"
+}

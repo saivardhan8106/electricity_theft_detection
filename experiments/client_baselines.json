@@ -1,0 +1,14 @@
+[
+    {
+        "model": "Centralized CNN-LSTM",
+        "checkpoint": "centralized_cnn_lstm.pt",
+        "scope": "centralized",
+        "dp_compatible": false
+    },
+    {
+        "model": "Centralized CNN-LSTM CB-Focal",
+        "checkpoint": "centralized_cnn_lstm_cb_focal.pt",
+        "scope": "centralized",
+        "dp_compatible": false
+    }
+]

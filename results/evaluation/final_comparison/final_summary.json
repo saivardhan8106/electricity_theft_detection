@@ -1,0 +1,33 @@
+{
+  "runs": 54,
+  "configurations": 18,
+  "reference_models": 11,
+  "privacy_verified_runs": 57,
+  "fairness_evidence_rows": 649,
+  "fairness_joined_runs": 54,
+  "membership_experiments": 5,
+  "membership_summary_rows": 70,
+  "validation_pareto_configurations": 1,
+  "primary_ap_effect": {
+    "metric": "average_precision",
+    "n": 3,
+    "mean": -0.00010904737792107965,
+    "std": 0.00015671974267422465,
+    "ci_low": -0.0004983608008739286,
+    "ci_high": 0.0002802660450317693,
+    "median": -7.707365389642412e-05,
+    "positive": 1,
+    "negative": 2,
+    "ties": 0,
+    "favorable": 1,
+    "cohen_dz": -0.6958113640331699,
+    "exact_p": 0.5,
+    "paired_t_p": 0.3513837960867673,
+    "constant_difference": false,
+    "holm_p": 1.0,
+    "significant_005": false
+  },
+  "issues": [],
+  "scope": "Descriptive fixed-partition comparisons; conditional DP; estimated communication; no test-based model selection; full-run privacy retained even when best checkpoint is earlier.",
+  "reporting": "On hold"
+}

@@ -1,0 +1,13 @@
+{
+  "appfl_runs": 54,
+  "matched_pairs": 27,
+  "paired_metric_records": 351,
+  "configuration_metric_records": 117,
+  "baseline_models": 11,
+  "controlled_scope": "FedProx mu only; matched recorded settings, fixed partitions, three seeds",
+  "baseline_scope": "Descriptive comparisons only; training settings and checkpoint selection not all matched",
+  "privacy_ablation": "No matched non-DP APP-FL run; isolated DP effect not estimated",
+  "loss_ablation": "Existing loss variants compared descriptively; training controls not verified",
+  "threshold_policy": "Maximum validation F1, highest threshold on ties",
+  "test_scope": "Same held-out test set; no test-based checkpoint or threshold selection"
+}
